@@ -25,7 +25,7 @@ python3 scripts/skill_sync.py readme    # 按仓库当前内容重新生成技�
 
 <!-- SKILLS:START -->
 
-共 46 个 skill，按名称排序。简介优先取 `scripts/readme-i18n.json` 的中文简介，未收录时用 `SKILL.md` 原文。
+共 45 个 skill，按名称排序。简介优先取 `scripts/readme-i18n.json` 的中文简介，未收录时用 `SKILL.md` 原文。
 
 | skill | 简介 |
 | --- | --- |
@@ -35,8 +35,6 @@ python3 scripts/skill_sync.py readme    # 按仓库当前内容重新生成技�
 | [bug-fix](bug-fix/) | 系统化的 bug 修复验证工作流，确保修复质量并防止回归... |
 | [commit-and-push](commit-and-push/) | 按 Conventional Commits 规范分析当前 git 变更、智能暂存文件、生成中文提交信息、执行提交并推送当前分支。用于用户要求“用中文提交并 push”、提到 `/commit_and_push`、或要求沿用 git-commit 逻辑但最终自动推送时。支持：(1) 根据 diff 自动判断 type 和 scope，(2) 按逻辑分组暂存文件，(3) 生成中文提交信息，(4) 安全推送当前分支，(5) 在提交失败时根据 hook 或报错修正后重新创建新提交。 |
 | [commit-with-chinese](commit-with-chinese/) | 按 Conventional Commits 规范分析当前 git 变更、智能暂存文件、生成中文提交信息并执行提交。用于用户要求“用中文提交”、提到 `/commit_with_chinese`、要求沿用 git-commit 逻辑但把提交信息改成中文时。支持：(1) 根据 diff 自动判断 type 和 scope，(2) 按逻辑分组暂存文件，(3) 生成中文标题、正文和 footer，(4) 在提交失败时根据 hook 或报错修正后重新创建新提交。 |
-| [commit_and_push](commit_and_push/) | 按 Conventional Commits 规范分析当前 git 变更、智能暂存文件、生成中文提交信息、执行提交并推送当前分支。用于用户要求“用中文提交并 push”、提到 `/commit_and_push`、或要求沿用 git-commit 逻辑但最终自动推送时。支持：(1) 根据 diff 自动判断 type 和 scope，(2) 按逻辑分组暂存文件，(3) 生成中文提交信息，(4) 安全推送当前分支，(5) 在提交失败时根据 hook 或报错修正后重新创建新提交。 |
-| [commit_with_chinese](commit_with_chinese/) | 按 Conventional Commits 规范分析当前 git 变更、智能暂存文件、生成中文提交信息并执行提交。用于用户要求“用中文提交”、提到 `/commit_with_chinese`、要求沿用 git-commit 逻辑但把提交信息改成中文时。支持：(1) 根据 diff 自动判断 type 和 scope，(2) 按逻辑分组暂存文件，(3) 生成中文标题、正文和 footer，(4) 在提交失败时根据 hook 或报错修正后重新创建新提交。 |
 | [create-readme](create-readme/) | 为项目创建 README.md 文件 |
 | [delete_skills](delete_skills/) | 按自然语言指令从 skills 仓库中删除一个或多个 skill，自动写入 .skillignore 忽略名单（防止下次 push 又把它带回来），刷新 README.md 技能列表，提交并推送到远端（默认 origin master）。用于用户要求「删除/移除某个 skill」「把 X 从 skills 仓库删掉」「skills 里不要 X 了」或提到 `/delete_skills`（skill 名为 `delete-skills`）时。 |
 | [design-an-interface](design-an-interface/) | 用并行子代理为一个模块生成多个截然不同的接口设计。适用于用户要设计 API、探索接口方案、比较模块形态，或提到 "design it twice"（同一设计做两遍）时。 |
@@ -75,5 +73,6 @@ python3 scripts/skill_sync.py readme    # 按仓库当前内容重新生成技�
 | [stitch-design-taste](stitch-design-taste/) | 面向 Google Stitch 的语义化设计系统技能。生成对 agent 友好的 DESIGN.md 文件，强制执行高端、反套路的 UI 标准——严谨的排版、校准过的配色、非对称布局、永续微动效，以及硬件加速性能。 |
 | [stitch-extract-design-md](stitch-extract-design-md/) | 直接从前端源码提取完整的设计系统文档（DESIGN.md）——支持 React、Vue、Svelte、 Angular、纯 HTML/CSS 或任意 Web 框架。通过分析组件文件、样式表、Tailwind 配置、 主题定义与设计令牌（design token），生成内容详实、与 Stitch 兼容的设计系统文档。 当用户想从现有代码库逆向还原设计系统、审查项目的视觉语言、从源文件中提取设计令牌， 或想弄清前端仓库的样式模式时，使用本技能——哪怕用户只是问“这个应用长什么样？” 或“把这段代码里的设计提取出来”。 |
 | [ui-ux-pro-max](ui-ux-pro-max/) | 面向 Web、移动端与桌面端的 UI/UX 设计智能。凡设计、搭建、审查或修复界面的任务均应使用本 skill，涵盖页面、组件、设计系统、无障碍、交互、响应式布局、字体排印、色彩、图表以及特定技术栈的 UI 实现。可检索的本地数据：79 种可检索风格（50 种启用）、192 组产品配色与推理档案、74 组字体搭配、119 条 UX 准则、105 个图标、17 个 GSAP 预设、25 种图表类型，以及 22 个技术栈。 |
+| [vertical-drama-storyboard](vertical-drama-storyboard/) | 把竖屏短剧剧本片段（如「3-1 日 内 恒远建筑-办公区/陈锋工位 出场人物：陈锋、银行客服（仅声音）」）转换成可直接拍摄的分镜脚本（大分镜／shot 列表），严格套用固定输出模板并遵守竖屏短剧镜头切换规则；也支持对单个 shot 做定向修改（如「shot5 改成给陈锋镜头」「shot6 改为中景」「改成 VO」）。用于用户发来短剧剧本片段要求「生成分镜／大分镜／分镜脚本」，或要求修改已有分镜镜头时。 |
 
 <!-- SKILLS:END -->
